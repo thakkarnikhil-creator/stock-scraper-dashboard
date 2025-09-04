@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Indian Stock Consultant Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f8f9fa; margin: 20px; }
+        h1 { color: #333; }
+        table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+        table, th, td { border: 1px solid #ccc; padding: 10px; }
+        th { background: #343a40; color: white; }
+        tr:nth-child(even) { background: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h1>📊 Live Indian Stock Consultant Recommendations</h1>
+    <table>
+        <tr>
+            <th>Consultant</th>
+            <th>Latest View (Headline)</th>
+            <th>Source</th>
+        </tr>
+        {% for r in recos %}
+        <tr>
+            <td>{{ r.consultant }}</td>
+            <td>{{ r.latest_view }}</td>
+            <td><a href="{{ r.source }}" target="_blank">Visit</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
