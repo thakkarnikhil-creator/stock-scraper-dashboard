@@ -1,0 +1,7 @@
+my-app/
+ ├─ pages/
+ │   ├─ index.tsx
+ │   └─ api/hello.ts
+ ├─ package.json
+ ├─ tsconfig.json
+ └─ next.config.js
